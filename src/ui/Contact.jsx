@@ -54,7 +54,7 @@ export default function Contact() {
             Download resume <Download size={17} aria-hidden="true"/>
           </a>
           <ul className="contact-socials" aria-label="Social profiles">
-            <li><a href="https://github.com/sumanth-dps" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} aria-hidden="true"/></a></li>
+            <li><a href="https://github.com/Sumanth-dondamuri" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} aria-hidden="true"/></a></li>
             <li><a href="https://linkedin.com/in/sumanth-dondamuri" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14} aria-hidden="true"/></a></li>
           </ul>
         </article>
